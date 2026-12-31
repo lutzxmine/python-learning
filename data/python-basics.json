@@ -1,0 +1,2093 @@
+{
+ "id": "dasar",
+ "title": "Python Dasar",
+ "video": "https://youtu.be/fmZX-5r0t5E",
+ "groups": [
+  {
+   "title": "Pengenalan Python",
+   "lessons": [
+    {
+     "id": "pendahuluan",
+     "title": "Pendahuluan",
+     "time": "00:00:00",
+     "exercises": []
+    },
+    {
+     "id": "pengenalan",
+     "title": "Pengenalan Python",
+     "time": "00:02:57",
+     "exercises": []
+    },
+    {
+     "id": "hello",
+     "title": "Hello Python",
+     "time": "00:18:55",
+     "exercises": [
+      {
+       "id": "dasar-hello-01",
+       "title": "Hello Python",
+       "difficulty": "Mudah",
+       "description": "Buat program yang menampilkan tulisan Hello, Python! ke layar menggunakan fungsi print().",
+       "goal": "Menjalankan program Python pertama.",
+       "concepts": [
+        "print()",
+        "string"
+       ],
+       "file": "01_hello_python.py",
+       "steps": [
+        "Buat file sesuai nama di atas.",
+        "Tulis kodemu, lalu jalankan."
+       ],
+       "input": "Tidak ada",
+       "output": "Hello, Python!",
+       "hint": "Letakkan teks di antara tanda kutip, di dalam print().",
+       "solution": "print(\"Hello, Python!\")",
+       "explanation": "print() menampilkan nilai yang ada di dalam kurung. Teks harus diapit tanda kutip."
+      },
+      {
+       "id": "dasar-hello-02",
+       "title": "Jadwal Belajar Pertama",
+       "difficulty": "Mudah",
+       "description": "Tampilkan tiga baris jadwal: judul, waktu belajar, dan targetmu, persis seperti contoh output.",
+       "goal": "Memahami bahwa perintah dijalankan berurutan dari atas.",
+       "concepts": [
+        "print()",
+        "urutan eksekusi"
+       ],
+       "file": "02_jadwal_belajar.py",
+       "steps": [
+        "Gunakan satu print() untuk setiap baris."
+       ],
+       "input": "Tidak ada",
+       "output": "Jadwal Belajar\nWaktu: malam hari\nTarget: menjalankan program",
+       "hint": "Kamu butuh tiga print().",
+       "solution": "print(\"Jadwal Belajar\")\nprint(\"Waktu: malam hari\")\nprint(\"Target: menjalankan program\")",
+       "explanation": "Python menjalankan kode dari atas ke bawah, jadi urutan print() menentukan urutan baris."
+      },
+      {
+       "id": "dasar-x-69",
+       "title": "Kutipan Ibu",
+       "difficulty": "Mudah",
+       "description": "Tampilkan kalimat yang di dalamnya ada tanda kutip dua, persis seperti contoh.",
+       "goal": "Menulis tanda kutip di dalam string.",
+       "concepts": [
+        "print()",
+        "string"
+       ],
+       "file": "03_kutipan_ibu.py",
+       "steps": [
+        "Pilih pembungkus string yang tepat",
+        "Cetak satu baris"
+       ],
+       "input": "Tidak ada",
+       "output": "Ibu bilang \"hati-hati\"",
+       "hint": "Bungkus dengan kutip satu.",
+       "solution": "print('Ibu bilang \"hati-hati\"')",
+       "explanation": "Kutip dua aman berada di dalam string yang dibungkus kutip satu."
+      },
+      {
+       "id": "dasar-x-70",
+       "title": "Surat Berjarak",
+       "difficulty": "Sedang",
+       "description": "Tampilkan salam, satu baris kosong, lalu penutup.",
+       "goal": "Mengatur baris kosong pada output.",
+       "concepts": [
+        "print()"
+       ],
+       "file": "04_surat_berjarak.py",
+       "steps": [
+        "Gunakan tiga print()",
+        "Biarkan print kedua kosong"
+       ],
+       "input": "Tidak ada",
+       "output": "Halo, teman\n\nSampai jumpa",
+       "hint": "print() tanpa isi tetap mencetak baris.",
+       "solution": "print(\"Halo, teman\")\nprint()\nprint(\"Sampai jumpa\")",
+       "explanation": "print() kosong menghasilkan baris kosong."
+      },
+      {
+       "id": "dasar-x-71",
+       "title": "Kotak Nama Toko",
+       "difficulty": "Sulit",
+       "description": "Buat bingkai dari karakter + - | di sekitar tulisan TOKO.",
+       "goal": "Menyusun output dengan presisi.",
+       "concepts": [
+        "print()",
+        "urutan"
+       ],
+       "file": "05_kotak_nama_toko.py",
+       "steps": [
+        "Cetak dari atas ke bawah",
+        "Samakan lebar tiap baris"
+       ],
+       "input": "Tidak ada",
+       "output": "+------+\n| TOKO |\n+------+",
+       "hint": "Spasi di dalam kutip ikut tercetak.",
+       "solution": "print(\"+------+\")\nprint(\"| TOKO |\")\nprint(\"+------+\")",
+       "explanation": "Setiap karakter di dalam string dicetak apa adanya."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Variabel dan Tipe Data",
+   "lessons": [
+    {
+     "id": "m4",
+     "title": "Variabel dan Tipe Data",
+     "time": "00:39:12",
+     "exercises": [
+      {
+       "id": "dasar-var-01",
+       "title": "Profil Hewan Peliharaan",
+       "difficulty": "Mudah",
+       "description": "Simpan nama dan umur seekor hewan peliharaan ke dalam variabel, lalu tampilkan keduanya. Namanya Mochi dan umurnya 2 tahun.",
+       "goal": "Membuat dan menampilkan variabel.",
+       "concepts": [
+        "variabel",
+        "str",
+        "int"
+       ],
+       "file": "06_profil_hewan.py",
+       "steps": [
+        "Buat variabel nama_hewan dan umur_hewan.",
+        "Tampilkan label dan isi variabel."
+       ],
+       "input": "Tidak ada",
+       "output": "Nama: Mochi\nUmur: 2",
+       "hint": "print() bisa menerima label dan variabel yang dipisahkan koma.",
+       "solution": "nama_hewan = \"Mochi\"\numur_hewan = 2\n\nprint(\"Nama:\", nama_hewan)\nprint(\"Umur:\", umur_hewan)",
+       "explanation": "Teks disimpan dengan tanda kutip (str), angka bulat tanpa kutip (int). Koma di print() otomatis memberi satu spasi."
+      },
+      {
+       "id": "dasar-var-02",
+       "title": "Kenali Tipe Data",
+       "difficulty": "Mudah",
+       "description": "Buat empat variabel berisi \"Bandung\", 7, 36.5, dan True. Tampilkan tipe data masing-masing secara berurutan.",
+       "goal": "Membedakan str, int, float, dan bool.",
+       "concepts": [
+        "type()",
+        "tipe data"
+       ],
+       "file": "07_kenali_tipe_data.py",
+       "steps": [
+        "Beri nama variabel sesuai isinya.",
+        "Gunakan type() di dalam print()."
+       ],
+       "input": "Tidak ada",
+       "output": "<class 'str'>\n<class 'int'>\n<class 'float'>\n<class 'bool'>",
+       "hint": "type(nama_variabel) memberi tahu tipe isinya.",
+       "solution": "kota = \"Bandung\"\njumlah_hari = 7\nsuhu = 36.5\nsedang_belajar = True\n\nprint(type(kota))\nprint(type(jumlah_hari))\nprint(type(suhu))\nprint(type(sedang_belajar))",
+       "explanation": "type() membaca tipe nilai di dalam variabel. float memakai titik sebagai desimal, dan bool hanya True atau False."
+      },
+      {
+       "id": "dasar-var-03",
+       "title": "Ganti Lagu Favorit",
+       "difficulty": "Mudah",
+       "description": "Variabel lagu awalnya berisi \"Pelangi\". Tampilkan isinya, ganti menjadi \"Bintang Kecil\", lalu tampilkan lagi.",
+       "goal": "Memahami bahwa isi variabel bisa diganti.",
+       "concepts": [
+        "variabel",
+        "assignment ulang"
+       ],
+       "file": "08_ganti_lagu.py",
+       "steps": [
+        "Gunakan satu nama variabel saja."
+       ],
+       "input": "Tidak ada",
+       "output": "Pelangi\nBintang Kecil",
+       "hint": "Tanda = bisa dipakai lagi pada variabel yang sama.",
+       "solution": "lagu = \"Pelangi\"\nprint(lagu)\n\nlagu = \"Bintang Kecil\"\nprint(lagu)",
+       "explanation": "Nilai baru menggantikan nilai lama. print() menampilkan isi variabel pada saat baris itu dijalankan."
+      },
+      {
+       "id": "dasar-var-04",
+       "title": "Sapa Pengunjung",
+       "difficulty": "Mudah",
+       "description": "Minta nama pengunjung, lalu sapa dengan nama tersebut.",
+       "goal": "Menerima input dan menyimpannya.",
+       "concepts": [
+        "input()",
+        "variabel"
+       ],
+       "file": "09_sapa_pengunjung.py",
+       "steps": [
+        "Gunakan input() tanpa teks di dalam kurung."
+       ],
+       "input": "Rani",
+       "output": "Selamat datang, Rani",
+       "hint": "Simpan hasil input() ke variabel.",
+       "solution": "nama = input()\nprint(\"Selamat datang,\", nama)",
+       "explanation": "input() menunggu ketikan lalu mengembalikannya sebagai str."
+      },
+      {
+       "id": "dasar-var-05",
+       "title": "Label Paket",
+       "difficulty": "Sedang",
+       "description": "Program menerima nama penerima, kota, lalu nomor rumah. Cetak label dengan urutan kota di paling atas.",
+       "goal": "Mengatur beberapa input dengan nama variabel yang jelas.",
+       "concepts": [
+        "input()",
+        "variabel",
+        "print()"
+       ],
+       "file": "10_label_paket.py",
+       "steps": [
+        "Baca input sesuai urutan: nama, kota, nomor.",
+        "Urutan tampilan berbeda dari urutan input."
+       ],
+       "input": "Dimas\nSemarang\n12",
+       "output": "Kota: Semarang\nPenerima: Dimas\nNomor rumah: 12",
+       "hint": "Simpan dulu semua input, baru tampilkan.",
+       "solution": "nama_penerima = input()\nkota = input()\nnomor_rumah = input()\n\nprint(\"Kota:\", kota)\nprint(\"Penerima:\", nama_penerima)\nprint(\"Nomor rumah:\", nomor_rumah)",
+       "explanation": "Karena setiap data punya variabel sendiri, urutan tampilannya bebas diatur."
+      },
+      {
+       "id": "dasar-var-06",
+       "title": "Dari Teks ke Angka",
+       "difficulty": "Sedang",
+       "description": "Terima jumlah buku dari input. Tampilkan tipe datanya sebelum dan sesudah diubah menjadi bilangan bulat.",
+       "goal": "Memahami hasil input() dan konversi tipe.",
+       "concepts": [
+        "input()",
+        "int()",
+        "type()"
+       ],
+       "file": "11_teks_ke_angka.py",
+       "steps": [
+        "Tampilkan tipe hasil input().",
+        "Ubah dengan int(), lalu tampilkan tipenya lagi."
+       ],
+       "input": "5",
+       "output": "<class 'str'>\n<class 'int'>",
+       "hint": "Walau yang diketik angka, input() tetap menghasilkan str.",
+       "solution": "jumlah_buku = input()\nprint(type(jumlah_buku))\n\njumlah_buku = int(jumlah_buku)\nprint(type(jumlah_buku))",
+       "explanation": "int() mengubah teks berisi angka bulat menjadi int. Hasilnya disimpan kembali ke variabel yang sama."
+      },
+      {
+       "id": "dasar-var-07",
+       "title": "Tukar Kursi",
+       "difficulty": "Sulit",
+       "description": "Terima dua nama: penghuni kursi A dan kursi B. Tukar isi kedua variabel, lalu tampilkan.",
+       "goal": "Melacak isi variabel langkah demi langkah.",
+       "concepts": [
+        "variabel sementara",
+        "input()"
+       ],
+       "file": "12_tukar_kursi.py",
+       "steps": [
+        "Tukar isi variabel, bukan hanya urutan print()."
+       ],
+       "input": "Ana\nBudi",
+       "output": "Kursi A: Budi\nKursi B: Ana",
+       "hint": "Simpan salah satu nama di variabel ketiga agar tidak hilang.",
+       "solution": "kursi_a = input()\nkursi_b = input()\n\nsementara = kursi_a\nkursi_a = kursi_b\nkursi_b = sementara\n\nprint(\"Kursi A:\", kursi_a)\nprint(\"Kursi B:\", kursi_b)",
+       "explanation": "Tanpa variabel sementara, nama di kursi A tertimpa dan hilang saat diisi nama dari kursi B."
+      },
+      {
+       "id": "dasar-var-08",
+       "title": "Geser Antrean",
+       "difficulty": "Sulit",
+       "description": "Terima tiga nama sesuai urutan antrean. Orang pertama pindah ke belakang, yang lain maju satu posisi. Ubah isi variabelnya.",
+       "goal": "Menyusun urutan assignment dengan benar.",
+       "concepts": [
+        "variabel",
+        "assignment ulang"
+       ],
+       "file": "13_geser_antrean.py",
+       "steps": [
+        "Gunakan variabel posisi_1, posisi_2, dan posisi_3."
+       ],
+       "input": "Ani\nBayu\nCitra",
+       "output": "Bayu\nCitra\nAni",
+       "hint": "Amankan dulu isi posisi_1.",
+       "solution": "posisi_1 = input()\nposisi_2 = input()\nposisi_3 = input()\n\norang_depan = posisi_1\nposisi_1 = posisi_2\nposisi_2 = posisi_3\nposisi_3 = orang_depan\n\nprint(posisi_1)\nprint(posisi_2)\nprint(posisi_3)",
+       "explanation": "Setiap posisi diisi setelah nilai lamanya sudah dipindahkan atau disimpan, sehingga tidak ada nama yang hilang."
+      },
+      {
+       "id": "dasar-var-09",
+       "title": "Data Anggota Klub",
+       "difficulty": "Sulit",
+       "description": "Terima nama, umur, dan tinggi badan (meter). Simpan umur sebagai int, tinggi sebagai float, dan status aktif sebagai True. Tampilkan datanya.",
+       "goal": "Memilih tipe data yang tepat untuk tiap informasi.",
+       "concepts": [
+        "int()",
+        "float()",
+        "bool",
+        "input()"
+       ],
+       "file": "14_data_anggota.py",
+       "steps": [
+        "Konversi input umur dan tinggi.",
+        "Status aktif tidak diminta dari input."
+       ],
+       "input": "Sinta\n20\n1.6",
+       "output": "Nama: Sinta\nUmur: 20\nTinggi: 1.6\nAktif: True\n<class 'int'>\n<class 'float'>",
+       "hint": "Gunakan int(input()) dan float(input()). Terakhir tampilkan tipe umur dan tinggi.",
+       "solution": "nama = input()\numur = int(input())\ntinggi = float(input())\naktif = True\n\nprint(\"Nama:\", nama)\nprint(\"Umur:\", umur)\nprint(\"Tinggi:\", tinggi)\nprint(\"Aktif:\", aktif)\nprint(type(umur))\nprint(type(tinggi))",
+       "explanation": "int() dan float() mengubah teks menjadi angka sesuai jenisnya. True ditulis tanpa kutip agar bertipe bool."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "String dan Manipulasi String",
+   "lessons": [
+    {
+     "id": "m5",
+     "title": "String dan Manipulasi String",
+     "time": "01:07:29",
+     "exercises": [
+      {
+       "id": "dasar-str-01",
+       "title": "Nama Lengkap",
+       "difficulty": "Mudah",
+       "description": "Terima nama depan dan nama belakang, lalu gabungkan dengan satu spasi di antaranya.",
+       "goal": "Menggabungkan string.",
+       "concepts": [
+        "+",
+        "input()"
+       ],
+       "file": "15_nama_lengkap.py",
+       "steps": [
+        "Baca dua input terpisah",
+        "Sisipkan spasi saat menggabungkan"
+       ],
+       "input": "Siti\nAminah",
+       "output": "Siti Aminah",
+       "hint": "Spasi juga sebuah string: \" \".",
+       "solution": "depan = input()\nbelakang = input()\nprint(depan + \" \" + belakang)",
+       "explanation": "Tanda + menyambung string apa adanya, jadi spasinya ditambahkan sendiri."
+      },
+      {
+       "id": "dasar-str-02",
+       "title": "Papan Pengumuman",
+       "difficulty": "Mudah",
+       "description": "Terima sebuah judul, tampilkan dalam huruf besar semua lalu huruf kecil semua.",
+       "goal": "Mengubah besar kecil huruf.",
+       "concepts": [
+        "upper()",
+        "lower()"
+       ],
+       "file": "16_papan_pengumuman.py",
+       "steps": [
+        "Simpan judul",
+        "Cetak dua versi hurufnya"
+       ],
+       "input": "Rapat Warga",
+       "output": "RAPAT WARGA\nrapat warga",
+       "hint": "Ada method upper() dan lower().",
+       "solution": "judul = input()\nprint(judul.upper())\nprint(judul.lower())",
+       "explanation": "Kedua method menghasilkan string baru, sedangkan judul tidak berubah."
+      },
+      {
+       "id": "dasar-str-03",
+       "title": "Panjang Username",
+       "difficulty": "Mudah",
+       "description": "Terima username lalu tampilkan jumlah karakternya.",
+       "goal": "Menghitung panjang string.",
+       "concepts": [
+        "len()"
+       ],
+       "file": "17_panjang_username.py",
+       "steps": [
+        "Baca username",
+        "Hitung lalu beri label"
+       ],
+       "input": "kodingseru",
+       "output": "Jumlah karakter: 10",
+       "hint": "Gunakan len().",
+       "solution": "username = input()\nprint(\"Jumlah karakter:\", len(username))",
+       "explanation": "len() menghitung semua karakter, termasuk spasi bila ada."
+      },
+      {
+       "id": "dasar-x-72",
+       "title": "Huruf Pertama Terakhir",
+       "difficulty": "Mudah",
+       "description": "Terima satu kata, tampilkan huruf pertama dan terakhirnya.",
+       "goal": "Mengakses karakter lewat indeks.",
+       "concepts": [
+        "indeks string"
+       ],
+       "file": "18_huruf_pertama_terakhir.py",
+       "steps": [
+        "Gunakan indeks awal",
+        "Gunakan indeks negatif"
+       ],
+       "input": "melati",
+       "output": "Awal: m\nAkhir: i",
+       "hint": "Indeks terakhir adalah -1.",
+       "solution": "kata = input()\nprint(\"Awal:\", kata[0])\nprint(\"Akhir:\", kata[-1])",
+       "explanation": "Setiap karakter string punya indeks."
+      },
+      {
+       "id": "dasar-str-04",
+       "title": "Rapikan Nama",
+       "difficulty": "Sedang",
+       "description": "Nama yang diketik punya spasi berlebih di tepi dan hurufnya berantakan. Rapikan menjadi huruf awal kapital tiap kata.",
+       "goal": "Merangkai method string.",
+       "concepts": [
+        "strip()",
+        "title()"
+       ],
+       "file": "19_rapikan_nama.py",
+       "steps": [
+        "Buang spasi tepi",
+        "Atur kapital",
+        "Simpan ke variabel baru"
+       ],
+       "input": "bUDI sANTOSO",
+       "output": "Budi Santoso",
+       "hint": "Buang spasi tepi dulu, lalu atur kapitalnya.",
+       "solution": "nama = input()\nnama_rapi = nama.strip().title()\nprint(nama_rapi)",
+       "explanation": "strip() membuang spasi di awal dan akhir, title() mengkapitalkan huruf pertama tiap kata."
+      },
+      {
+       "id": "dasar-str-05",
+       "title": "Kode Inisial",
+       "difficulty": "Sedang",
+       "description": "Terima nama kota dan buat kode dari tiga huruf pertamanya dalam huruf besar.",
+       "goal": "Mengambil potongan string.",
+       "concepts": [
+        "slicing",
+        "upper()"
+       ],
+       "file": "20_kode_inisial.py",
+       "steps": [
+        "Ambil tiga huruf pertama",
+        "Ubah ke huruf besar"
+       ],
+       "input": "surabaya",
+       "output": "Kode: SUR",
+       "hint": "Potongan [0:3] berisi indeks 0, 1, dan 2.",
+       "solution": "kota = input()\nkode = kota[0:3].upper()\nprint(\"Kode:\", kode)",
+       "explanation": "Indeks dimulai dari 0 dan batas akhir slicing tidak ikut diambil."
+      },
+      {
+       "id": "dasar-str-06",
+       "title": "Ganti Jadwal",
+       "difficulty": "Sedang",
+       "description": "Pada kalimat jadwal, ganti kata Senin dengan Jumat.",
+       "goal": "Mengganti bagian string.",
+       "concepts": [
+        "replace()",
+        "f-string"
+       ],
+       "file": "21_ganti_jadwal.py",
+       "steps": [
+        "Ganti kata harinya",
+        "Sisipkan ke f-string"
+       ],
+       "input": "Les hari Senin sore",
+       "output": "Jadwal baru: Les hari Jumat sore",
+       "hint": "replace(teks_lama, teks_baru).",
+       "solution": "jadwal = input()\njadwal_baru = jadwal.replace(\"Senin\", \"Jumat\")\nprint(f\"Jadwal baru: {jadwal_baru}\")",
+       "explanation": "replace() membuat string baru. f-string menyisipkan isi variabel lewat kurung kurawal."
+      },
+      {
+       "id": "dasar-x-73",
+       "title": "Balik Kata",
+       "difficulty": "Sedang",
+       "description": "Terima satu kata dan tampilkan terbalik.",
+       "goal": "Memakai slicing dengan langkah negatif.",
+       "concepts": [
+        "slicing"
+       ],
+       "file": "22_balik_kata.py",
+       "steps": [
+        "Gunakan slicing dengan langkah",
+        "Simpan hasilnya"
+       ],
+       "input": "katak",
+       "output": "katak",
+       "hint": "Langkah slicing bisa negatif.",
+       "solution": "kata = input()\nterbalik = kata[::-1]\nprint(terbalik)",
+       "explanation": "[::-1] membaca string dari belakang."
+      },
+      {
+       "id": "dasar-x-74",
+       "title": "Hitung Kata Jualan",
+       "difficulty": "Sedang",
+       "description": "Hitung berapa kali kata murah muncul dalam iklan, tanpa membedakan huruf besar kecil.",
+       "goal": "Menghitung kemunculan kata.",
+       "concepts": [
+        "lower()",
+        "count()"
+       ],
+       "file": "23_hitung_kata_jualan.py",
+       "steps": [
+        "Ubah ke huruf kecil",
+        "Hitung kemunculannya"
+       ],
+       "input": "Murah sekali, sangat murah",
+       "output": "Jumlah: 2",
+       "hint": "Ada method count().",
+       "solution": "iklan = input().lower()\nprint(\"Jumlah:\", iklan.count(\"murah\"))",
+       "explanation": "lower() menyamakan huruf sebelum count() menghitung."
+      },
+      {
+       "id": "dasar-str-07",
+       "title": "Samarkan Nomor",
+       "difficulty": "Sulit",
+       "description": "Terima nomor anggota 8 karakter. Tampilkan hanya 2 karakter pertama dan 2 terakhir, di tengahnya tulis ****.",
+       "goal": "Memadukan slicing dan penggabungan.",
+       "concepts": [
+        "slicing",
+        "+"
+       ],
+       "file": "24_samarkan_nomor.py",
+       "steps": [
+        "Ambil bagian depan dan belakang",
+        "Gabungkan dengan bintang"
+       ],
+       "input": "AB93KT71",
+       "output": "AB****71",
+       "hint": "Indeks negatif dihitung dari belakang.",
+       "solution": "nomor = input()\nawal = nomor[:2]\nakhir = nomor[-2:]\nprint(awal + \"****\" + akhir)",
+       "explanation": "[:2] mengambil bagian depan dan [-2:] bagian belakang."
+      },
+      {
+       "id": "dasar-x-75",
+       "title": "Alamat Email Sekolah",
+       "difficulty": "Sulit",
+       "description": "Dari nama lengkap dua kata, buat email: huruf kecil, spasi jadi titik, diakhiri @sekolah.id.",
+       "goal": "Menentukan urutan pengolahan string.",
+       "concepts": [
+        "strip()",
+        "lower()",
+        "replace()"
+       ],
+       "file": "25_alamat_email_sekolah.py",
+       "steps": [
+        "Rapikan spasi tepi",
+        "Ganti spasi tengah",
+        "Tambahkan domain"
+       ],
+       "input": "Raka Putra",
+       "output": "raka.putra@sekolah.id",
+       "hint": "Rapikan dulu baru ganti spasi.",
+       "solution": "nama = input().strip().lower()\nemail = nama.replace(\" \", \".\") + \"@sekolah.id\"\nprint(email)",
+       "explanation": "Jika spasi tepi tidak dibuang, titik akan muncul di awal atau akhir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Operator",
+   "lessons": [
+    {
+     "id": "m6",
+     "title": "Operator",
+     "time": "01:34:20",
+     "exercises": [
+      {
+       "id": "dasar-op-01",
+       "title": "Total Belanja",
+       "difficulty": "Mudah",
+       "description": "Terima harga satu buku dan jumlahnya. Total diperoleh dari harga dikali jumlah.",
+       "goal": "Memakai perkalian.",
+       "concepts": [
+        "*",
+        "int()"
+       ],
+       "file": "26_total_belanja.py",
+       "steps": [
+        "Baca harga lalu jumlah",
+        "Ubah ke int sebelum dikali"
+       ],
+       "input": "4000\n3",
+       "output": "Total: 12000",
+       "hint": "Ubah input menjadi int dulu.",
+       "solution": "harga = int(input())\njumlah = int(input())\ntotal = harga * jumlah\nprint(\"Total:\", total)",
+       "explanation": "Operator * mengalikan dua angka. Tanpa int(), input masih berupa teks."
+      },
+      {
+       "id": "dasar-op-02",
+       "title": "Bagi Permen",
+       "difficulty": "Mudah",
+       "description": "Permen dibagi rata ke sejumlah anak. Terima jumlah permen dan anak, tampilkan bagian tiap anak dan sisanya.",
+       "goal": "Membedakan pembagian bulat dan sisa.",
+       "concepts": [
+        "//",
+        "%"
+       ],
+       "file": "27_bagi_permen.py",
+       "steps": [
+        "Baca permen lalu anak",
+        "Hitung bagian dan sisa"
+       ],
+       "input": "17\n5",
+       "output": "Per anak: 3\nSisa: 2",
+       "hint": "// untuk hasil bulat, % untuk sisa.",
+       "solution": "permen = int(input())\nanak = int(input())\nprint(\"Per anak:\", permen // anak)\nprint(\"Sisa:\", permen % anak)",
+       "explanation": "// membuang bagian desimal dan % memberi sisa pembagian."
+      },
+      {
+       "id": "dasar-op-03",
+       "title": "Cek Target Membaca",
+       "difficulty": "Mudah",
+       "description": "Target membaca adalah 20 halaman. Terima jumlah halaman yang dibaca dan tampilkan True jika target tercapai.",
+       "goal": "Membandingkan angka.",
+       "concepts": [
+        ">=",
+        "bool"
+       ],
+       "file": "28_cek_target_membaca.py",
+       "steps": [
+        "Bandingkan dengan 20",
+        "Cetak hasil perbandingan"
+       ],
+       "input": "25",
+       "output": "True",
+       "hint": "Hasil perbandingan sudah berupa True atau False.",
+       "solution": "halaman = int(input())\ntarget_tercapai = halaman >= 20\nprint(target_tercapai)",
+       "explanation": ">= bernilai True bila angka kiri lebih besar atau sama. Tidak perlu if."
+      },
+      {
+       "id": "dasar-x-76",
+       "title": "Keliling Meja",
+       "difficulty": "Mudah",
+       "description": "Meja persegi panjang. Keliling = 2 x (panjang + lebar). Terima panjang lalu lebar.",
+       "goal": "Mengatur prioritas operator.",
+       "concepts": [
+        "+",
+        "*",
+        "prioritas"
+       ],
+       "file": "29_keliling_meja.py",
+       "steps": [
+        "Jumlahkan dalam kurung",
+        "Kalikan 2"
+       ],
+       "input": "5\n3",
+       "output": "Keliling: 16",
+       "hint": "Kurung dikerjakan lebih dulu.",
+       "solution": "panjang = int(input())\nlebar = int(input())\nprint(\"Keliling:\", 2 * (panjang + lebar))",
+       "explanation": "Tanpa kurung, hanya panjang yang dikali 2."
+      },
+      {
+       "id": "dasar-op-04",
+       "title": "Ubah Menit",
+       "difficulty": "Sedang",
+       "description": "Ubah durasi dalam menit menjadi jam dan menit. Satu jam berisi 60 menit.",
+       "goal": "Memecah nilai dengan // dan %.",
+       "concepts": [
+        "//",
+        "%",
+        "f-string"
+       ],
+       "file": "30_ubah_menit.py",
+       "steps": [
+        "Hitung jam penuh",
+        "Hitung sisa menit"
+       ],
+       "input": "135",
+       "output": "2 jam 15 menit",
+       "hint": "Berapa kelompok 60, dan berapa sisanya?",
+       "solution": "total_menit = int(input())\njam = total_menit // 60\nmenit = total_menit % 60\nprint(f\"{jam} jam {menit} menit\")",
+       "explanation": "// menghitung jam penuh, % mengambil menit yang tersisa."
+      },
+      {
+       "id": "dasar-op-05",
+       "title": "Saldo Celengan",
+       "difficulty": "Sedang",
+       "description": "Saldo awal celengan 10000. Terima uang masuk lalu uang keluar, perbarui saldo setiap kali.",
+       "goal": "Memakai operator penugasan.",
+       "concepts": [
+        "+=",
+        "-="
+       ],
+       "file": "31_saldo_celengan.py",
+       "steps": [
+        "Tambah uang masuk",
+        "Kurangi uang keluar"
+       ],
+       "input": "5000\n2000",
+       "output": "Saldo: 13000",
+       "hint": "+= menambah nilai variabel yang sudah ada.",
+       "solution": "saldo = 10000\nsaldo += int(input())\nsaldo -= int(input())\nprint(\"Saldo:\", saldo)",
+       "explanation": "saldo += x sama artinya dengan saldo = saldo + x."
+      },
+      {
+       "id": "dasar-x-77",
+       "title": "Kembalian Pecahan",
+       "difficulty": "Sedang",
+       "description": "Terima uang kembalian kelipatan 1000. Pecah menjadi lembar 5000 dan 1000 sesedikit mungkin.",
+       "goal": "Memecah angka bertahap.",
+       "concepts": [
+        "//",
+        "%"
+       ],
+       "file": "32_kembalian_pecahan.py",
+       "steps": [
+        "Hitung lembar 5000",
+        "Olah sisanya"
+       ],
+       "input": "13000",
+       "output": "5000: 2\n1000: 3",
+       "hint": "Gunakan // lalu %.",
+       "solution": "uang = int(input())\nlima = uang // 5000\nsisa = uang % 5000\nprint(\"5000:\", lima)\nprint(\"1000:\", sisa // 1000)",
+       "explanation": "Pecahan terbesar diambil dulu, sisanya dipecah lagi."
+      },
+      {
+       "id": "dasar-x-78",
+       "title": "Lampu Belum Padam",
+       "difficulty": "Sedang",
+       "description": "Terima status sakelar (on/off). Tampilkan True jika lampu tidak padam.",
+       "goal": "Membalik nilai bool.",
+       "concepts": [
+        "not",
+        "=="
+       ],
+       "file": "33_lampu_belum_padam.py",
+       "steps": [
+        "Buat perbandingan dengan off",
+        "Balik hasilnya dengan not"
+       ],
+       "input": "on",
+       "output": "True",
+       "hint": "not membalik True dan False.",
+       "solution": "status = input()\npadam = status == \"off\"\nprint(not padam)",
+       "explanation": "Jika padam bernilai False, not padam bernilai True."
+      },
+      {
+       "id": "dasar-op-06",
+       "title": "Syarat Masuk Wahana",
+       "difficulty": "Sulit",
+       "description": "Pengunjung boleh naik jika tingginya minimal 120 cm dan punya tiket (jawab ya atau tidak). Tampilkan True atau False.",
+       "goal": "Menggabungkan dua syarat.",
+       "concepts": [
+        "and",
+        "==",
+        ">="
+       ],
+       "file": "34_syarat_masuk_wahana.py",
+       "steps": [
+        "Baca tinggi lalu tiket",
+        "Gabungkan dua syarat"
+       ],
+       "input": "130\nya",
+       "output": "True",
+       "hint": "Kedua syarat harus benar.",
+       "solution": "tinggi = int(input())\ntiket = input()\nboleh_naik = tinggi >= 120 and tiket == \"ya\"\nprint(boleh_naik)",
+       "explanation": "and hanya True jika kedua sisinya True. == membandingkan, = menyimpan."
+      },
+      {
+       "id": "dasar-op-07",
+       "title": "Tiket Diskon",
+       "difficulty": "Sulit",
+       "description": "Diskon berlaku untuk pelajar, atau untuk orang berumur 60 tahun ke atas. Terima umur dan status pelajar (ya/tidak).",
+       "goal": "Memakai logika or.",
+       "concepts": [
+        "or",
+        ">=",
+        "=="
+       ],
+       "file": "35_tiket_diskon.py",
+       "steps": [
+        "Baca umur lalu status",
+        "Cukup satu syarat terpenuhi"
+       ],
+       "input": "65\ntidak",
+       "output": "Dapat diskon: True",
+       "hint": "Cukup salah satu syarat terpenuhi.",
+       "solution": "umur = int(input())\npelajar = input()\ndapat_diskon = pelajar == \"ya\" or umur >= 60\nprint(\"Dapat diskon:\", dapat_diskon)",
+       "explanation": "or bernilai True bila minimal satu perbandingan benar."
+      },
+      {
+       "id": "dasar-x-79",
+       "title": "Digit Loker",
+       "difficulty": "Sulit",
+       "description": "Terima nomor loker tiga digit. Tampilkan jumlah ketiga digitnya memakai operasi angka.",
+       "goal": "Mengambil digit dengan // dan %.",
+       "concepts": [
+        "//",
+        "%"
+       ],
+       "file": "36_digit_loker.py",
+       "steps": [
+        "Ambil ratusan",
+        "Ambil puluhan",
+        "Ambil satuan"
+       ],
+       "input": "472",
+       "output": "Jumlah: 13",
+       "hint": "% 10 mengambil digit terakhir.",
+       "solution": "nomor = int(input())\nratusan = nomor // 100\npuluhan = nomor // 10 % 10\nsatuan = nomor % 10\nprint(\"Jumlah:\", ratusan + puluhan + satuan)",
+       "explanation": "// membuang digit belakang, % 10 mengambil digit yang tersisa paling kanan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kontrol Alur Program",
+   "lessons": [
+    {
+     "id": "m7",
+     "title": "Kontrol Alur Program",
+     "time": "01:53:10",
+     "exercises": [
+      {
+       "id": "dasar-if-01",
+       "title": "Pengingat Payung",
+       "difficulty": "Mudah",
+       "description": "Terima cuaca. Jika hujan, tampilkan Bawa payung. Selain itu tidak menampilkan apa pun.",
+       "goal": "Memakai if.",
+       "concepts": [
+        "if",
+        "=="
+       ],
+       "file": "37_pengingat_payung.py",
+       "steps": [
+        "Baca cuaca",
+        "Cetak hanya saat hujan"
+       ],
+       "input": "hujan",
+       "output": "Bawa payung",
+       "hint": "Jangan lupa titik dua dan indentasi.",
+       "solution": "cuaca = input()\nif cuaca == \"hujan\":\n    print(\"Bawa payung\")",
+       "explanation": "Baris yang menjorok hanya dijalankan jika syarat if bernilai True."
+      },
+      {
+       "id": "dasar-if-02",
+       "title": "Ganjil atau Genap",
+       "difficulty": "Mudah",
+       "description": "Terima bilangan bulat dan tentukan Genap atau Ganjil. Bilangan genap bersisa 0 saat dibagi 2.",
+       "goal": "Memilih dari dua kemungkinan.",
+       "concepts": [
+        "if",
+        "else",
+        "%"
+       ],
+       "file": "38_ganjil_atau_genap.py",
+       "steps": [
+        "Cari sisa bagi 2",
+        "Pilih satu dari dua pesan"
+       ],
+       "input": "7",
+       "output": "Ganjil",
+       "hint": "Periksa sisa bagi 2.",
+       "solution": "angka = int(input())\nif angka % 2 == 0:\n    print(\"Genap\")\nelse:\n    print(\"Ganjil\")",
+       "explanation": "else menangani semua angka yang tidak genap."
+      },
+      {
+       "id": "dasar-x-56",
+       "title": "Baterai Lemah",
+       "difficulty": "Mudah",
+       "description": "Terima persentase baterai. Jika di bawah 20, tampilkan Isi daya. Program selalu menampilkan Selesai.",
+       "goal": "Membedakan kode di dalam dan di luar if.",
+       "concepts": [
+        "if"
+       ],
+       "file": "39_baterai_lemah.py",
+       "steps": [
+        "Ubah input ke int",
+        "Tentukan baris mana yang menjorok"
+       ],
+       "input": "15",
+       "output": "Isi daya\nSelesai",
+       "hint": "Selesai berada di luar if.",
+       "solution": "baterai = int(input())\nif baterai < 20:\n    print(\"Isi daya\")\nprint(\"Selesai\")",
+       "explanation": "Baris tanpa indentasi selalu dijalankan."
+      },
+      {
+       "id": "dasar-if-03",
+       "title": "Predikat Nilai",
+       "difficulty": "Sedang",
+       "description": "Nilai 85 ke atas A, 70 ke atas B, selain itu C. Terima nilai dan tampilkan predikatnya.",
+       "goal": "Menyusun urutan syarat.",
+       "concepts": [
+        "if",
+        "elif",
+        "else"
+       ],
+       "file": "40_predikat_nilai.py",
+       "steps": [
+        "Periksa batas A dulu",
+        "Uji juga nilai 85 dan 70"
+       ],
+       "input": "78",
+       "output": "B",
+       "hint": "Periksa batas tertinggi lebih dulu.",
+       "solution": "nilai = int(input())\nif nilai >= 85:\n    print(\"A\")\nelif nilai >= 70:\n    print(\"B\")\nelse:\n    print(\"C\")",
+       "explanation": "Python berhenti di syarat True pertama, sehingga urutannya penting."
+      },
+      {
+       "id": "dasar-if-04",
+       "title": "Pintu Masuk Akun",
+       "difficulty": "Sedang",
+       "description": "Username yang benar admin dan sandinya rahasia123. Bedakan pesan untuk username salah dan sandi salah.",
+       "goal": "Memakai if bersarang.",
+       "concepts": [
+        "if bersarang"
+       ],
+       "file": "41_pintu_masuk_akun.py",
+       "steps": [
+        "Periksa username dulu",
+        "Periksa sandi di dalamnya"
+       ],
+       "input": "admin\nabc",
+       "output": "Sandi salah",
+       "hint": "Sandi baru diperiksa jika username benar.",
+       "solution": "username = input()\nsandi = input()\nif username == \"admin\":\n    if sandi == \"rahasia123\":\n        print(\"Berhasil masuk\")\n    else:\n        print(\"Sandi salah\")\nelse:\n    print(\"Username tidak ditemukan\")",
+       "explanation": "if di dalam if hanya diperiksa ketika syarat luarnya terpenuhi."
+      },
+      {
+       "id": "dasar-x-57",
+       "title": "Jam Buka Toko",
+       "difficulty": "Sedang",
+       "description": "Toko buka dari jam 8 sampai sebelum jam 17. Terima jam dan tampilkan Buka atau Tutup.",
+       "goal": "Memeriksa rentang dan nilai batasnya.",
+       "concepts": [
+        "if",
+        "and"
+       ],
+       "file": "42_jam_buka_toko.py",
+       "steps": [
+        "Tulis dua batas waktu",
+        "Uji dengan jam 8 dan 17"
+       ],
+       "input": "17",
+       "output": "Tutup",
+       "hint": "Kedua batas harus terpenuhi.",
+       "solution": "jam = int(input())\nif jam >= 8 and jam < 17:\n    print(\"Buka\")\nelse:\n    print(\"Tutup\")",
+       "explanation": "Jam 17 tidak lebih kecil dari 17, jadi toko sudah tutup."
+      },
+      {
+       "id": "dasar-if-05",
+       "title": "Ongkos Kirim",
+       "difficulty": "Sulit",
+       "description": "Belanja minimal 100000 gratis ongkir. Di bawah itu, ongkir 10000 untuk dalam kota dan 20000 untuk luar kota. Tampilkan total bayar.",
+       "goal": "Menyusun keputusan berlapis.",
+       "concepts": [
+        "if",
+        "elif",
+        "else"
+       ],
+       "file": "43_ongkos_kirim.py",
+       "steps": [
+        "Tentukan ongkir",
+        "Jumlahkan dengan belanja"
+       ],
+       "input": "60000\nluar",
+       "output": "Total bayar: 80000",
+       "hint": "Tentukan ongkir dulu, hitung total sekali di akhir.",
+       "solution": "belanja = int(input())\nwilayah = input()\nif belanja >= 100000:\n    ongkir = 0\nelif wilayah == \"dalam\":\n    ongkir = 10000\nelse:\n    ongkir = 20000\nprint(\"Total bayar:\", belanja + ongkir)",
+       "explanation": "Setiap cabang mengisi ongkir, lalu satu baris total berlaku untuk semuanya."
+      },
+      {
+       "id": "dasar-x-58",
+       "title": "Suit Dua Pemain",
+       "difficulty": "Sulit",
+       "description": "Terima pilihan dua pemain (batu, gunting, kertas). Tampilkan Seri, Pemain 1, atau Pemain 2. Anggap input selalu valid.",
+       "goal": "Merangkum banyak kemungkinan menjadi sedikit cabang.",
+       "concepts": [
+        "if",
+        "elif",
+        "or"
+       ],
+       "file": "44_suit_dua_pemain.py",
+       "steps": [
+        "Tangani seri lebih dulu",
+        "Daftar tiga cara Pemain 1 menang"
+       ],
+       "input": "kertas\nbatu",
+       "output": "Pemain 1",
+       "hint": "Selain seri dan menang, pasti Pemain 2.",
+       "solution": "a = input()\nb = input()\nif a == b:\n    print(\"Seri\")\nelif (a == \"batu\" and b == \"gunting\") or (a == \"gunting\" and b == \"kertas\") or (a == \"kertas\" and b == \"batu\"):\n    print(\"Pemain 1\")\nelse:\n    print(\"Pemain 2\")",
+       "explanation": "Dengan mendaftar kemenangan satu pemain, sisanya otomatis untuk lawan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perulangan",
+   "lessons": [
+    {
+     "id": "m8",
+     "title": "Perulangan",
+     "time": "02:19:49",
+     "exercises": [
+      {
+       "id": "dasar-loop-01",
+       "title": "Hitung Mundur",
+       "difficulty": "Mudah",
+       "description": "Tampilkan 5 sampai 1, lalu tulisan Mulai!",
+       "goal": "Memakai range menurun.",
+       "concepts": [
+        "for",
+        "range()"
+       ],
+       "file": "45_hitung_mundur.py",
+       "steps": [
+        "Atur range menurun",
+        "Cetak penutup di luar loop"
+       ],
+       "input": "Tidak ada",
+       "output": "5\n4\n3\n2\n1\nMulai!",
+       "hint": "range(awal, batas, langkah).",
+       "solution": "for angka in range(5, 0, -1):\n    print(angka)\nprint(\"Mulai!\")",
+       "explanation": "Angka batas tidak ikut, dan langkah -1 membuat hitungan turun."
+      },
+      {
+       "id": "dasar-loop-02",
+       "title": "Tabel Perkalian",
+       "difficulty": "Mudah",
+       "description": "Terima satu angka dan tampilkan perkaliannya dari 1 sampai 5.",
+       "goal": "Mengulang perhitungan.",
+       "concepts": [
+        "for",
+        "range()",
+        "f-string"
+       ],
+       "file": "46_tabel_perkalian.py",
+       "steps": [
+        "Ulangi pengali 1 sampai 5",
+        "Susun baris dengan f-string"
+       ],
+       "input": "3",
+       "output": "3 x 1 = 3\n3 x 2 = 6\n3 x 3 = 9\n3 x 4 = 12\n3 x 5 = 15",
+       "hint": "Gunakan range(1, 6).",
+       "solution": "angka = int(input())\nfor pengali in range(1, 6):\n    print(f\"{angka} x {pengali} = {angka * pengali}\")",
+       "explanation": "Variabel pengali berubah di setiap putaran."
+      },
+      {
+       "id": "dasar-x-59",
+       "title": "Deret Kursi Genap",
+       "difficulty": "Mudah",
+       "description": "Tampilkan nomor kursi genap dari 2 sampai 10.",
+       "goal": "Mengatur awal, batas, dan langkah range.",
+       "concepts": [
+        "for",
+        "range()"
+       ],
+       "file": "47_deret_kursi_genap.py",
+       "steps": [
+        "Gunakan langkah pada range",
+        "Pastikan 10 ikut tampil"
+       ],
+       "input": "Tidak ada",
+       "output": "2\n4\n6\n8\n10",
+       "hint": "Batas akhir range tidak ikut.",
+       "solution": "for kursi in range(2, 11, 2):\n    print(kursi)",
+       "explanation": "Langkah 2 melompati angka ganjil."
+      },
+      {
+       "id": "dasar-loop-03",
+       "title": "Jumlah Tabungan Harian",
+       "difficulty": "Sedang",
+       "description": "Terima jumlah hari, lalu tabungan tiap hari. Tampilkan totalnya.",
+       "goal": "Mengumpulkan nilai.",
+       "concepts": [
+        "for",
+        "+="
+       ],
+       "file": "48_jumlah_tabungan_harian.py",
+       "steps": [
+        "Mulai total dari nol",
+        "Tambah tiap putaran"
+       ],
+       "input": "3\n2000\n5000\n1000",
+       "output": "Total: 8000",
+       "hint": "Siapkan total = 0 sebelum perulangan.",
+       "solution": "jumlah_hari = int(input())\ntotal = 0\nfor hari in range(jumlah_hari):\n    total += int(input())\nprint(\"Total:\", total)",
+       "explanation": "total dibuat di luar loop agar tidak kembali ke nol di tiap putaran."
+      },
+      {
+       "id": "dasar-loop-04",
+       "title": "Tebak Kata Sandi",
+       "difficulty": "Sedang",
+       "description": "Terus minta kata sandi sampai yang diketik python. Lalu tampilkan jumlah percobaan.",
+       "goal": "Mengulang sampai syarat terpenuhi.",
+       "concepts": [
+        "while",
+        "+="
+       ],
+       "file": "49_tebak_kata_sandi.py",
+       "steps": [
+        "Baca tebakan pertama",
+        "Ulangi selama salah",
+        "Hitung percobaan"
+       ],
+       "input": "java\nruby\npython",
+       "output": "Percobaan: 3",
+       "hint": "Loop berjalan selama sandi belum benar.",
+       "solution": "sandi = input()\npercobaan = 1\nwhile sandi != \"python\":\n    sandi = input()\n    percobaan += 1\nprint(\"Percobaan:\", percobaan)",
+       "explanation": "Input baru di dalam loop mengubah syarat sehingga loop bisa berhenti."
+      },
+      {
+       "id": "dasar-x-60",
+       "title": "Nilai Tertinggi",
+       "difficulty": "Sedang",
+       "description": "Terima banyaknya nilai (minimal 1), lalu tiap nilai. Cari yang tertinggi tanpa max().",
+       "goal": "Menyimpan hasil sementara selama perulangan.",
+       "concepts": [
+        "for",
+        "if"
+       ],
+       "file": "50_nilai_tertinggi.py",
+       "steps": [
+        "Jadikan nilai pertama patokan",
+        "Bandingkan nilai berikutnya"
+       ],
+       "input": "3\n70\n95\n80",
+       "output": "Tertinggi: 95",
+       "hint": "Simpan juara sementara.",
+       "solution": "banyak = int(input())\ntertinggi = int(input())\nfor urutan in range(banyak - 1):\n    nilai = int(input())\n    if nilai > tertinggi:\n        tertinggi = nilai\nprint(\"Tertinggi:\", tertinggi)",
+       "explanation": "Juara sementara diganti setiap ada nilai yang lebih besar."
+      },
+      {
+       "id": "dasar-loop-05",
+       "title": "Hitung Huruf Vokal",
+       "difficulty": "Sulit",
+       "description": "Terima satu kata dan hitung huruf vokalnya (a, i, u, e, o).",
+       "goal": "Menelusuri string dengan syarat.",
+       "concepts": [
+        "for",
+        "if",
+        "in"
+       ],
+       "file": "51_hitung_huruf_vokal.py",
+       "steps": [
+        "Samakan jadi huruf kecil",
+        "Periksa tiap huruf"
+       ],
+       "input": "Belajar",
+       "output": "Vokal: 3",
+       "hint": "for bisa mengambil huruf satu per satu.",
+       "solution": "kata = input().lower()\njumlah = 0\nfor huruf in kata:\n    if huruf in \"aiueo\":\n        jumlah += 1\nprint(\"Vokal:\", jumlah)",
+       "explanation": "lower() membuat huruf besar ikut terhitung. in memeriksa apakah huruf ada di \"aiueo\"."
+      },
+      {
+       "id": "dasar-loop-06",
+       "title": "Pindai Barang",
+       "difficulty": "Sulit",
+       "description": "Terus terima nama barang. Kata kosong dilewati, kata selesai menghentikan program. Tampilkan jumlah barang.",
+       "goal": "Mengendalikan loop.",
+       "concepts": [
+        "while",
+        "break",
+        "continue"
+       ],
+       "file": "52_pindai_barang.py",
+       "steps": [
+        "Hentikan pada selesai",
+        "Lewati kata kosong"
+       ],
+       "input": "buku\nkosong\npensil\nselesai",
+       "output": "Jumlah barang: 2",
+       "hint": "break keluar dari loop, continue lanjut ke putaran berikutnya.",
+       "solution": "jumlah = 0\nwhile True:\n    barang = input()\n    if barang == \"selesai\":\n        break\n    if barang == \"kosong\":\n        continue\n    jumlah += 1\nprint(\"Jumlah barang:\", jumlah)",
+       "explanation": "Hanya barang yang lolos dua pemeriksaan yang dihitung."
+      },
+      {
+       "id": "dasar-x-61",
+       "title": "Segitiga Bintang",
+       "difficulty": "Sulit",
+       "description": "Terima tinggi, lalu buat segitiga siku-siku: baris pertama satu bintang, bertambah satu tiap baris. Gunakan loop bersarang.",
+       "goal": "Memahami hubungan loop luar dan loop dalam.",
+       "concepts": [
+        "loop bersarang",
+        "for"
+       ],
+       "file": "53_segitiga_bintang.py",
+       "steps": [
+        "Loop luar untuk baris",
+        "Loop dalam menyusun bintang"
+       ],
+       "input": "4",
+       "output": "*\n**\n***\n****",
+       "hint": "Mulai tiap baris dengan string kosong.",
+       "solution": "tinggi = int(input())\nfor baris in range(1, tinggi + 1):\n    bintang = \"\"\n    for kolom in range(baris):\n        bintang += \"*\"\n    print(bintang)",
+       "explanation": "Loop dalam berjalan sebanyak nomor baris."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Struktur Data",
+   "lessons": [
+    {
+     "id": "m9",
+     "title": "Struktur Data",
+     "time": "02:47:23",
+     "exercises": [
+      {
+       "id": "dasar-data-01",
+       "title": "Daftar Belanja",
+       "difficulty": "Mudah",
+       "description": "Buat list berisi roti dan susu, tambahkan item dari input, lalu tampilkan list dan jumlah itemnya.",
+       "goal": "Menambah isi list.",
+       "concepts": [
+        "list",
+        "append()",
+        "len()"
+       ],
+       "file": "54_daftar_belanja.py",
+       "steps": [
+        "Buat list awal",
+        "Tambahkan input",
+        "Cetak isi dan panjangnya"
+       ],
+       "input": "telur",
+       "output": "['roti', 'susu', 'telur']\nJumlah: 3",
+       "hint": "Gunakan append().",
+       "solution": "belanja = [\"roti\", \"susu\"]\nbelanja.append(input())\nprint(belanja)\nprint(\"Jumlah:\", len(belanja))",
+       "explanation": "append() menambah item di akhir list."
+      },
+      {
+       "id": "dasar-data-02",
+       "title": "Ujung Antrean",
+       "difficulty": "Mudah",
+       "description": "Dari list antrean Ani, Bayu, Citra, Dodi, tampilkan orang pertama dan terakhir.",
+       "goal": "Mengakses indeks list.",
+       "concepts": [
+        "list",
+        "indeks"
+       ],
+       "file": "55_ujung_antrean.py",
+       "steps": [
+        "Ambil indeks pertama",
+        "Ambil indeks terakhir"
+       ],
+       "input": "Tidak ada",
+       "output": "Pertama: Ani\nTerakhir: Dodi",
+       "hint": "Indeks -1 adalah item terakhir.",
+       "solution": "antrean = [\"Ani\", \"Bayu\", \"Citra\", \"Dodi\"]\nprint(\"Pertama:\", antrean[0])\nprint(\"Terakhir:\", antrean[-1])",
+       "explanation": "Indeks list mulai dari 0, indeks negatif dihitung dari belakang."
+      },
+      {
+       "id": "dasar-x-62",
+       "title": "Batal Pesanan",
+       "difficulty": "Mudah",
+       "description": "Dari list teh, kopi, jus, hapus pesanan sesuai input, lalu tampilkan sisanya. Anggap pesanannya ada.",
+       "goal": "Menghapus item list berdasarkan isinya.",
+       "concepts": [
+        "list",
+        "remove()"
+       ],
+       "file": "56_batal_pesanan.py",
+       "steps": [
+        "Buat list",
+        "Hapus berdasarkan isi"
+       ],
+       "input": "kopi",
+       "output": "['teh', 'jus']",
+       "hint": "Gunakan remove().",
+       "solution": "pesanan = [\"teh\", \"kopi\", \"jus\"]\npesanan.remove(input())\nprint(pesanan)",
+       "explanation": "remove() menghapus item pertama yang isinya sama."
+      },
+      {
+       "id": "dasar-data-03",
+       "title": "Koordinat Tetap",
+       "difficulty": "Sedang",
+       "description": "Simpan lokasi pos sebagai tuple (3, 8), lalu pisahkan ke variabel x dan y.",
+       "goal": "Membongkar tuple.",
+       "concepts": [
+        "tuple",
+        "unpacking"
+       ],
+       "file": "57_koordinat_tetap.py",
+       "steps": [
+        "Buat tuple",
+        "Bongkar ke x dan y"
+       ],
+       "input": "Tidak ada",
+       "output": "x: 3\ny: 8",
+       "hint": "Dua variabel bisa diisi sekaligus.",
+       "solution": "posisi = (3, 8)\nx, y = posisi\nprint(\"x:\", x)\nprint(\"y:\", y)",
+       "explanation": "Tuple tidak bisa diubah, cocok untuk data tetap. Isinya dibagi ke x dan y sesuai urutan."
+      },
+      {
+       "id": "dasar-data-04",
+       "title": "Tamu Unik",
+       "difficulty": "Sedang",
+       "description": "Terima 4 nama tamu, sebagian bisa sama. Tampilkan jumlah nama yang berbeda.",
+       "goal": "Menghilangkan data ganda.",
+       "concepts": [
+        "set",
+        "add()",
+        "for"
+       ],
+       "file": "58_tamu_unik.py",
+       "steps": [
+        "Mulai dengan set kosong",
+        "Masukkan empat nama"
+       ],
+       "input": "Ani\nBudi\nAni\nBudi",
+       "output": "Tamu unik: 2",
+       "hint": "set tidak menyimpan nilai kembar.",
+       "solution": "tamu = set()\nfor nomor in range(4):\n    tamu.add(input())\nprint(\"Tamu unik:\", len(tamu))",
+       "explanation": "Nama yang sudah ada diabaikan oleh add()."
+      },
+      {
+       "id": "dasar-x-63",
+       "title": "Saring Nilai Lulus",
+       "difficulty": "Sedang",
+       "description": "Dari nilai 60, 85, 70, 90, buat list baru berisi nilai minimal 75.",
+       "goal": "Membuat list baru dari hasil seleksi.",
+       "concepts": [
+        "list",
+        "for",
+        "if"
+       ],
+       "file": "59_saring_nilai_lulus.py",
+       "steps": [
+        "Siapkan list kosong",
+        "Masukkan yang memenuhi syarat"
+       ],
+       "input": "Tidak ada",
+       "output": "[85, 90]",
+       "hint": "append() di dalam if.",
+       "solution": "nilai_semua = [60, 85, 70, 90]\nlulus = []\nfor nilai in nilai_semua:\n    if nilai >= 75:\n        lulus.append(nilai)\nprint(lulus)",
+       "explanation": "List asal tetap utuh, hasil saringan ditampung terpisah."
+      },
+      {
+       "id": "dasar-data-05",
+       "title": "Stok Warung",
+       "difficulty": "Sulit",
+       "description": "Stok awal beras 10 dan gula 5. Terima nama barang dan jumlah terjual. Perbarui stok jika barang ada.",
+       "goal": "Membaca dan mengubah dictionary.",
+       "concepts": [
+        "dict",
+        "if",
+        "in"
+       ],
+       "file": "60_stok_warung.py",
+       "steps": [
+        "Cek barang ada",
+        "Kurangi stoknya"
+       ],
+       "input": "gula\n2",
+       "output": "Sisa: 3",
+       "hint": "Periksa dengan in sebelum mengakses.",
+       "solution": "stok = {\"beras\": 10, \"gula\": 5}\nbarang = input()\nterjual = int(input())\nif barang in stok:\n    stok[barang] -= terjual\n    print(\"Sisa:\", stok[barang])\nelse:\n    print(\"Barang tidak ada\")",
+       "explanation": "Nama barang menjadi key, jumlah stok menjadi value."
+      },
+      {
+       "id": "dasar-x-64",
+       "title": "Hitung Suara",
+       "difficulty": "Sulit",
+       "description": "Terima 5 nama pilihan. Hitung suara tiap nama dengan dictionary dan tampilkan sesuai urutan pertama muncul.",
+       "goal": "Memakai dictionary sebagai penghitung.",
+       "concepts": [
+        "dict",
+        "for"
+       ],
+       "file": "61_hitung_suara.py",
+       "steps": [
+        "Cek apakah nama sudah jadi key",
+        "Tampilkan semua pasangan"
+       ],
+       "input": "Ani\nBudi\nAni\nAni\nBudi",
+       "output": "Ani 3\nBudi 2",
+       "hint": "Nama baru mulai dari 1.",
+       "solution": "suara = {}\nfor nomor in range(5):\n    nama = input()\n    if nama in suara:\n        suara[nama] += 1\n    else:\n        suara[nama] = 1\nfor nama in suara:\n    print(nama, suara[nama])",
+       "explanation": "Key menyimpan nama dan value menyimpan jumlah suaranya."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Function",
+   "lessons": [
+    {
+     "id": "m10",
+     "title": "Function",
+     "time": "03:16:47",
+     "exercises": [
+      {
+       "id": "dasar-func-01",
+       "title": "Garis Pemisah",
+       "difficulty": "Mudah",
+       "description": "Buat function yang mencetak lima tanda sama dengan, lalu pakai sebelum dan sesudah judul Menu.",
+       "goal": "Membuat dan memanggil function.",
+       "concepts": [
+        "def"
+       ],
+       "file": "62_garis_pemisah.py",
+       "steps": [
+        "Definisikan function",
+        "Panggil dua kali"
+       ],
+       "input": "Tidak ada",
+       "output": "=====\nMenu\n=====",
+       "hint": "Definisikan sekali, panggil dua kali.",
+       "solution": "def cetak_garis():\n    print(\"=====\")\n\ncetak_garis()\nprint(\"Menu\")\ncetak_garis()",
+       "explanation": "Kode di dalam function baru jalan ketika dipanggil."
+      },
+      {
+       "id": "dasar-func-02",
+       "title": "Sapaan Kelas",
+       "difficulty": "Mudah",
+       "description": "Buat function dengan parameter nama dan kelas. Parameter kelas bernilai bawaan Python Dasar.",
+       "goal": "Memakai parameter default.",
+       "concepts": [
+        "def",
+        "parameter default"
+       ],
+       "file": "63_sapaan_kelas.py",
+       "steps": [
+        "Beri nilai default",
+        "Panggil dengan nama saja"
+       ],
+       "input": "Lina",
+       "output": "Halo Lina, selamat belajar Python Dasar",
+       "hint": "Nilai default ditulis setelah tanda =.",
+       "solution": "def sapa(nama, kelas=\"Python Dasar\"):\n    print(f\"Halo {nama}, selamat belajar {kelas}\")\n\nsapa(input())",
+       "explanation": "Jika argumen kelas tidak diberikan, nilai default dipakai."
+      },
+      {
+       "id": "dasar-x-85",
+       "title": "Konversi Jarak",
+       "difficulty": "Mudah",
+       "description": "Buat function yang mengubah kilometer menjadi meter. 1 km = 1000 m.",
+       "goal": "Berlatih def pada kasus baru.",
+       "concepts": [
+        "def",
+        "return"
+       ],
+       "file": "64_konversi_jarak.py",
+       "steps": [
+        "Buat satu parameter",
+        "Kembalikan hasilnya"
+       ],
+       "input": "3",
+       "output": "3000 meter",
+       "hint": "Kalikan dengan 1000.",
+       "solution": "def ke_meter(km):\n    return km * 1000\n\nprint(ke_meter(int(input())), \"meter\")",
+       "explanation": "Parameter km menerima angka dari pemanggil."
+      },
+      {
+       "id": "dasar-func-03",
+       "title": "Luas Kebun",
+       "difficulty": "Sedang",
+       "description": "Kebun berbentuk persegi panjang. Luas = panjang x lebar. Buat function yang mengembalikan luasnya.",
+       "goal": "Mengembalikan nilai.",
+       "concepts": [
+        "def",
+        "return"
+       ],
+       "file": "65_luas_kebun.py",
+       "steps": [
+        "Buat dua parameter",
+        "Kembalikan hasil kali"
+       ],
+       "input": "8\n3",
+       "output": "Luas: 24",
+       "hint": "Gunakan return, bukan print, di dalam function.",
+       "solution": "def hitung_luas(panjang, lebar):\n    return panjang * lebar\n\nluas = hitung_luas(int(input()), int(input()))\nprint(\"Luas:\", luas)",
+       "explanation": "return mengirim hasil ke pemanggil sehingga bisa disimpan."
+      },
+      {
+       "id": "dasar-x-65",
+       "title": "Cek Kata Sandi",
+       "difficulty": "Sedang",
+       "description": "Buat function yang mengembalikan True jika sandi minimal 8 karakter.",
+       "goal": "Mengembalikan hasil bernilai bool.",
+       "concepts": [
+        "def",
+        "return",
+        "len()"
+       ],
+       "file": "66_cek_kata_sandi.py",
+       "steps": [
+        "Buat satu parameter",
+        "Kembalikan hasil perbandingan"
+       ],
+       "input": "rahasia",
+       "output": "False",
+       "hint": "Perbandingan sudah bernilai True atau False.",
+       "solution": "def cukup_panjang(sandi):\n    return len(sandi) >= 8\n\nprint(cukup_panjang(input()))",
+       "explanation": "Function bisa langsung mengembalikan hasil perbandingan."
+      },
+      {
+       "id": "dasar-x-86",
+       "title": "Hitung Lulus",
+       "difficulty": "Sedang",
+       "description": "Buat function cek_lulus (minimal 75), lalu pakai untuk menghitung jumlah nilai lulus dari 80, 60, 75.",
+       "goal": "Berlatih def pada kasus baru.",
+       "concepts": [
+        "def",
+        "for",
+        "if"
+       ],
+       "file": "67_hitung_lulus.py",
+       "steps": [
+        "Function mengembalikan bool",
+        "Panggil di dalam loop"
+       ],
+       "input": "Tidak ada",
+       "output": "Lulus: 2",
+       "hint": "Hasil function bisa jadi syarat if.",
+       "solution": "def cek_lulus(nilai):\n    return nilai >= 75\n\njumlah = 0\nfor nilai in [80, 60, 75]:\n    if cek_lulus(nilai):\n        jumlah += 1\nprint(\"Lulus:\", jumlah)",
+       "explanation": "Aturan lulus cukup ditulis di satu tempat."
+      },
+      {
+       "id": "dasar-func-04",
+       "title": "Rata Rata Nilai",
+       "difficulty": "Sulit",
+       "description": "Buat function yang menerima list nilai dan mengembalikan rata-rata, yaitu total dibagi banyaknya nilai. Pakai data 80, 90, 70.",
+       "goal": "Memadukan list, loop, dan return.",
+       "concepts": [
+        "def",
+        "for",
+        "return"
+       ],
+       "file": "68_rata_rata_nilai.py",
+       "steps": [
+        "Jumlahkan dengan loop",
+        "Bagi dengan banyak nilai"
+       ],
+       "input": "Tidak ada",
+       "output": "Rata-rata: 80.0",
+       "hint": "Jumlahkan dulu, bagi setelah loop.",
+       "solution": "def hitung_rata(daftar_nilai):\n    total = 0\n    for nilai in daftar_nilai:\n        total += nilai\n    return total / len(daftar_nilai)\n\nprint(\"Rata-rata:\", hitung_rata([80, 90, 70]))",
+       "explanation": "return berada di luar loop agar semua nilai terjumlah lebih dulu."
+      },
+      {
+       "id": "dasar-func-05",
+       "title": "Menu Kasir",
+       "difficulty": "Sulit",
+       "description": "Harga teh 4000 dan kopi 6000. Buat function pencari harga. Terus terima pesanan sampai selesai, lalu tampilkan total. Menu yang tidak ada bernilai 0.",
+       "goal": "Memecah program dengan function.",
+       "concepts": [
+        "def",
+        "dict",
+        "while"
+       ],
+       "file": "69_menu_kasir.py",
+       "steps": [
+        "Simpan harga di dictionary",
+        "Ulangi sampai selesai"
+       ],
+       "input": "teh\nkopi\njus\nselesai",
+       "output": "Total: 10000",
+       "hint": "Periksa dulu apakah menu ada di dictionary.",
+       "solution": "def cari_harga(menu):\n    daftar = {\"teh\": 4000, \"kopi\": 6000}\n    if menu in daftar:\n        return daftar[menu]\n    return 0\n\ntotal = 0\npesanan = input()\nwhile pesanan != \"selesai\":\n    total += cari_harga(pesanan)\n    pesanan = input()\nprint(\"Total:\", total)",
+       "explanation": "Function memeriksa menu dengan in. Menu yang tidak ada menghasilkan 0."
+      },
+      {
+       "id": "dasar-x-66",
+       "title": "Hasil Dua Nilai",
+       "difficulty": "Sulit",
+       "description": "Buat function yang mengembalikan nilai terkecil dan terbesar dari dua angka, tanpa min() dan max().",
+       "goal": "Mengembalikan dua nilai sekaligus.",
+       "concepts": [
+        "def",
+        "tuple"
+       ],
+       "file": "70_hasil_dua_nilai.py",
+       "steps": [
+        "Kembalikan dua nilai",
+        "Tampung di dua variabel"
+       ],
+       "input": "9\n4",
+       "output": "Terkecil: 4\nTerbesar: 9",
+       "hint": "return bisa mengirim dua nilai dipisah koma.",
+       "solution": "def urutkan(a, b):\n    if a < b:\n        return a, b\n    return b, a\n\nkecil, besar = urutkan(int(input()), int(input()))\nprint(\"Terkecil:\", kecil)\nprint(\"Terbesar:\", besar)",
+       "explanation": "Dua nilai dikirim sebagai tuple lalu dibongkar ke dua variabel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Penanganan Error",
+   "lessons": [
+    {
+     "id": "m11",
+     "title": "Penanganan Error",
+     "time": "03:47:19",
+     "exercises": [
+      {
+       "id": "dasar-err-01",
+       "title": "Umur Harus Angka",
+       "difficulty": "Mudah",
+       "description": "Terima umur. Jika input bukan bilangan bulat, tampilkan pesan ramah.",
+       "goal": "Menangani input salah.",
+       "concepts": [
+        "try",
+        "except ValueError"
+       ],
+       "file": "71_umur_harus_angka.py",
+       "steps": [
+        "Konversi di dalam try",
+        "Tangkap ValueError"
+       ],
+       "input": "dua",
+       "output": "Umur harus berupa angka",
+       "hint": "int() memunculkan ValueError untuk teks bukan angka.",
+       "solution": "try:\n    umur = int(input())\n    print(\"Umur:\", umur)\nexcept ValueError:\n    print(\"Umur harus berupa angka\")",
+       "explanation": "except hanya berjalan jika kode di try gagal dengan error tersebut."
+      },
+      {
+       "id": "dasar-x-83",
+       "title": "Indeks Di Luar Daftar",
+       "difficulty": "Mudah",
+       "description": "List hari berisi Senin, Selasa, Rabu. Terima indeks dan tampilkan harinya. Tangani indeks yang tidak tersedia.",
+       "goal": "Berlatih try pada kasus baru.",
+       "concepts": [
+        "try",
+        "IndexError"
+       ],
+       "file": "72_indeks_di_luar_daftar.py",
+       "steps": [
+        "Akses list di dalam try",
+        "Tangkap IndexError"
+       ],
+       "input": "5",
+       "output": "Hari tidak ada",
+       "hint": "Error untuk indeks list adalah IndexError.",
+       "solution": "hari = [\"Senin\", \"Selasa\", \"Rabu\"]\ntry:\n    print(hari[int(input())])\nexcept IndexError:\n    print(\"Hari tidak ada\")",
+       "explanation": "except berjalan saat indeks melewati isi list."
+      },
+      {
+       "id": "dasar-err-02",
+       "title": "Bagi Tagihan",
+       "difficulty": "Sedang",
+       "description": "Bagi tagihan ke sejumlah orang. Tangani input bukan angka dan jumlah orang nol.",
+       "goal": "Menangani beberapa jenis error.",
+       "concepts": [
+        "try",
+        "except",
+        "ZeroDivisionError"
+       ],
+       "file": "73_bagi_tagihan.py",
+       "steps": [
+        "Letakkan hitungan di try",
+        "Buat dua except"
+       ],
+       "input": "50000\n0",
+       "output": "Jumlah orang tidak boleh nol",
+       "hint": "Pakai dua blok except.",
+       "solution": "try:\n    tagihan = int(input())\n    orang = int(input())\n    print(\"Per orang:\", tagihan // orang)\nexcept ValueError:\n    print(\"Masukkan angka\")\nexcept ZeroDivisionError:\n    print(\"Jumlah orang tidak boleh nol\")",
+       "explanation": "Tiap jenis error mendapat pesan yang sesuai."
+      },
+      {
+       "id": "dasar-x-67",
+       "title": "Menu Tidak Ada",
+       "difficulty": "Sedang",
+       "description": "Harga roti 5000 dan susu 7000. Terima nama menu. Tangani menu yang tidak ada dengan except KeyError.",
+       "goal": "Menangani key yang tidak ditemukan.",
+       "concepts": [
+        "try",
+        "KeyError"
+       ],
+       "file": "74_menu_tidak_ada.py",
+       "steps": [
+        "Akses dictionary di dalam try",
+        "Tulis pesan di except"
+       ],
+       "input": "keju",
+       "output": "Menu tidak tersedia",
+       "hint": "Key yang tidak ada memunculkan KeyError.",
+       "solution": "harga = {\"roti\": 5000, \"susu\": 7000}\ntry:\n    print(\"Harga:\", harga[input()])\nexcept KeyError:\n    print(\"Menu tidak tersedia\")",
+       "explanation": "except menangkap error saat key tidak ditemukan."
+      },
+      {
+       "id": "dasar-x-84",
+       "title": "Selalu Tutup Sesi",
+       "difficulty": "Sedang",
+       "description": "Terima nominal. Tampilkan nominalnya atau pesan salah, lalu selalu tampilkan Sesi selesai.",
+       "goal": "Berlatih try pada kasus baru.",
+       "concepts": [
+        "try",
+        "finally"
+       ],
+       "file": "75_selalu_tutup_sesi.py",
+       "steps": [
+        "Siapkan try dan except",
+        "Tambahkan finally"
+       ],
+       "input": "seribu",
+       "output": "Input salah\nSesi selesai",
+       "hint": "finally dijalankan dalam kondisi apa pun.",
+       "solution": "try:\n    nominal = int(input())\n    print(\"Nominal:\", nominal)\nexcept ValueError:\n    print(\"Input salah\")\nfinally:\n    print(\"Sesi selesai\")",
+       "explanation": "Baik berhasil maupun gagal, blok finally tetap berjalan."
+      },
+      {
+       "id": "dasar-err-03",
+       "title": "Minta Sampai Benar",
+       "difficulty": "Sulit",
+       "description": "Terus minta nomor kursi sampai yang diketik bilangan bulat.",
+       "goal": "Memadukan loop dan penanganan error.",
+       "concepts": [
+        "while",
+        "try",
+        "except"
+       ],
+       "file": "76_minta_sampai_benar.py",
+       "steps": [
+        "Ulangi tanpa batas",
+        "Keluar setelah konversi berhasil"
+       ],
+       "input": "a\nb\n7",
+       "output": "Coba lagi\nCoba lagi\nKursi: 7",
+       "hint": "break diletakkan setelah konversi berhasil.",
+       "solution": "while True:\n    try:\n        kursi = int(input())\n        break\n    except ValueError:\n        print(\"Coba lagi\")\nprint(\"Kursi:\", kursi)",
+       "explanation": "Jika konversi gagal, break terlewati dan loop mengulang."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "File Input Output",
+   "lessons": [
+    {
+     "id": "m12",
+     "title": "File Input Output",
+     "time": "04:06:29",
+     "exercises": [
+      {
+       "id": "dasar-file-01",
+       "title": "Catatan Pertama",
+       "difficulty": "Mudah",
+       "description": "Simpan satu catatan dari input ke catatan.txt, lalu baca dan tampilkan.",
+       "goal": "Menulis dan membaca file.",
+       "concepts": [
+        "open()",
+        "with",
+        "write",
+        "read"
+       ],
+       "file": "77_catatan_pertama.py",
+       "steps": [
+        "Tulis dengan mode w",
+        "Buka lagi untuk membaca"
+       ],
+       "input": "Belajar file",
+       "output": "Belajar file",
+       "hint": "Mode w menulis, mode r membaca.",
+       "solution": "teks = input()\nwith open(\"catatan.txt\", \"w\") as berkas:\n    berkas.write(teks)\n\nwith open(\"catatan.txt\", \"r\") as berkas:\n    print(berkas.read())",
+       "explanation": "with menutup file secara otomatis."
+      },
+      {
+       "id": "dasar-x-80",
+       "title": "Simpan Tiga Hobi",
+       "difficulty": "Mudah",
+       "description": "Terima tiga hobi, tulis satu per baris ke hobi.txt, lalu tampilkan isinya.",
+       "goal": "Menulis banyak baris ke file.",
+       "concepts": [
+        "open()",
+        "for",
+        "write"
+       ],
+       "file": "78_simpan_tiga_hobi.py",
+       "steps": [
+        "Tulis dalam loop",
+        "Baca seluruh isi"
+       ],
+       "input": "baca\nmasak\nlari",
+       "output": "baca\nmasak\nlari",
+       "hint": "Tambahkan \\n di akhir tiap hobi.",
+       "solution": "with open(\"hobi.txt\", \"w\") as berkas:\n    for nomor in range(3):\n        berkas.write(input() + \"\\n\")\n\nwith open(\"hobi.txt\") as berkas:\n    print(berkas.read())",
+       "explanation": "Karakter baris baru memisahkan tiap data."
+      },
+      {
+       "id": "dasar-file-02",
+       "title": "Tambah Buku Tamu",
+       "difficulty": "Sedang",
+       "description": "Tulis nama Ani ke tamu.txt, tambahkan nama dari input tanpa menghapus Ani, lalu tampilkan isinya.",
+       "goal": "Membedakan mode w dan a.",
+       "concepts": [
+        "mode a"
+       ],
+       "file": "79_tambah_buku_tamu.py",
+       "steps": [
+        "Tulis Ani",
+        "Tambah nama dengan mode a",
+        "Baca per baris"
+       ],
+       "input": "Budi",
+       "output": "Ani\nBudi",
+       "hint": "Mode a menambah di akhir file.",
+       "solution": "with open(\"tamu.txt\", \"w\") as berkas:\n    berkas.write(\"Ani\\n\")\n\nwith open(\"tamu.txt\", \"a\") as berkas:\n    berkas.write(input() + \"\\n\")\n\nwith open(\"tamu.txt\") as berkas:\n    for baris in berkas:\n        print(baris.strip())",
+       "explanation": "Mode w mengganti isi, sedangkan a mempertahankannya."
+      },
+      {
+       "id": "dasar-x-81",
+       "title": "Hitung Baris",
+       "difficulty": "Sedang",
+       "description": "Tulis tiga nama buah ke buah.txt, lalu hitung jumlah barisnya.",
+       "goal": "Menelusuri file per baris.",
+       "concepts": [
+        "for",
+        "with"
+       ],
+       "file": "80_hitung_baris.py",
+       "steps": [
+        "Tulis file",
+        "Tambah penghitung tiap baris"
+       ],
+       "input": "Tidak ada",
+       "output": "Baris: 3",
+       "hint": "File bisa ditelusuri dengan for.",
+       "solution": "with open(\"buah.txt\", \"w\") as berkas:\n    berkas.write(\"apel\\nmangga\\njeruk\\n\")\n\njumlah = 0\nwith open(\"buah.txt\") as berkas:\n    for baris in berkas:\n        jumlah += 1\nprint(\"Baris:\", jumlah)",
+       "explanation": "Setiap putaran membaca satu baris."
+      },
+      {
+       "id": "dasar-file-03",
+       "title": "Buka Jika Ada",
+       "difficulty": "Sulit",
+       "description": "Coba baca rahasia.txt yang belum ada. Tampilkan pesan, bukan error.",
+       "goal": "Menangani file yang tidak ada.",
+       "concepts": [
+        "try",
+        "FileNotFoundError"
+       ],
+       "file": "81_buka_jika_ada.py",
+       "steps": [
+        "Coba buka file",
+        "Tangkap FileNotFoundError"
+       ],
+       "input": "Tidak ada",
+       "output": "File belum ada",
+       "hint": "Nama error-nya FileNotFoundError.",
+       "solution": "try:\n    with open(\"rahasia.txt\") as berkas:\n        print(berkas.read())\nexcept FileNotFoundError:\n    print(\"File belum ada\")",
+       "explanation": "Program tetap berjalan walau file tidak ditemukan."
+      },
+      {
+       "id": "dasar-x-68",
+       "title": "Total Dari File",
+       "difficulty": "Sulit",
+       "description": "Tulis angka 10, 20, 30 ke angka.txt (satu per baris), lalu baca dan jumlahkan.",
+       "goal": "Mengubah teks dari file menjadi angka.",
+       "concepts": [
+        "with",
+        "for",
+        "int()"
+       ],
+       "file": "82_total_dari_file.py",
+       "steps": [
+        "Tulis dengan karakter baris baru",
+        "Ubah tiap baris ke int"
+       ],
+       "input": "Tidak ada",
+       "output": "Total: 60",
+       "hint": "Isi file selalu dibaca sebagai teks.",
+       "solution": "with open(\"angka.txt\", \"w\") as berkas:\n    berkas.write(\"10\\n20\\n30\\n\")\n\ntotal = 0\nwith open(\"angka.txt\") as berkas:\n    for baris in berkas:\n        total += int(baris)\nprint(\"Total:\", total)",
+       "explanation": "int() mengabaikan karakter baris baru di akhir teks."
+      },
+      {
+       "id": "dasar-x-82",
+       "title": "Cari Di Kontak",
+       "difficulty": "Sulit",
+       "description": "Tulis Ani dan Budi ke kontak.txt. Terima nama, lalu tampilkan Ada atau Tidak ada.",
+       "goal": "Mencari data di dalam file.",
+       "concepts": [
+        "for",
+        "if",
+        "strip()"
+       ],
+       "file": "83_cari_di_kontak.py",
+       "steps": [
+        "Baca per baris",
+        "Buang karakter baris baru",
+        "Catat hasil pencarian"
+       ],
+       "input": "Budi",
+       "output": "Ada",
+       "hint": "strip() sebelum membandingkan.",
+       "solution": "with open(\"kontak.txt\", \"w\") as berkas:\n    berkas.write(\"Ani\\nBudi\\n\")\n\ndicari = input()\nketemu = False\nwith open(\"kontak.txt\") as berkas:\n    for baris in berkas:\n        if baris.strip() == dicari:\n            ketemu = True\nif ketemu:\n    print(\"Ada\")\nelse:\n    print(\"Tidak ada\")",
+       "explanation": "Tanpa strip(), baris masih memuat karakter baris baru sehingga tidak sama."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Kalkulator Sederhana",
+   "lessons": [
+    {
+     "id": "m13",
+     "title": "Aplikasi Kalkulator Sederhana",
+     "time": "04:22:35",
+     "exercises": [
+      {
+       "id": "dasar-kalkulator-01",
+       "title": "Kalkulator Berulang",
+       "difficulty": "Mini Project",
+       "description": "Buat kalkulator tambah, kurang, kali, dan bagi yang berulang sampai operator selesai. Tangani pembagian nol dan operator tidak dikenal. Urutan input: operator, angka pertama, angka kedua.",
+       "goal": "Menggabungkan function, loop, dan percabangan.",
+       "concepts": [
+        "def",
+        "while",
+        "if"
+       ],
+       "file": "84_kalkulator_berulang.py",
+       "steps": [
+        "Buat function hitung",
+        "Cegah bagi nol",
+        "Ulangi sampai selesai"
+       ],
+       "input": "+\n4\n5\n/\n3\n0\nselesai",
+       "output": "9.0\nTidak bisa dibagi nol",
+       "hint": "Pisahkan perhitungan ke dalam function.",
+       "solution": "def hitung(operator, a, b):\n    if operator == \"+\":\n        return a + b\n    if operator == \"-\":\n        return a - b\n    if operator == \"*\":\n        return a * b\n    if operator == \"/\":\n        if b == 0:\n            return \"Tidak bisa dibagi nol\"\n        return a / b\n    return \"Operator tidak dikenal\"\n\noperator = input()\nwhile operator != \"selesai\":\n    a = float(input())\n    b = float(input())\n    print(hitung(operator, a, b))\n    operator = input()",
+       "explanation": "Loop mengatur interaksi, function mengatur hitungan."
+      },
+      {
+       "id": "dasar-x-87",
+       "title": "Kalkulator Dengan Riwayat",
+       "difficulty": "Mini Project",
+       "description": "Buat penjumlah berulang. Terima angka sampai selesai, tampilkan total berjalan, lalu seluruh riwayat angka. Abaikan input bukan angka.",
+       "goal": "Berlatih while pada kasus baru.",
+       "concepts": [
+        "while",
+        "list",
+        "try"
+       ],
+       "file": "85_kalkulator_dengan_riwayat.py",
+       "steps": [
+        "Simpan angka dalam list",
+        "Tangkap input salah",
+        "Cetak riwayat di akhir"
+       ],
+       "input": "10\nabc\n5\nselesai",
+       "output": "Total: 10\nBukan angka\nTotal: 15\nRiwayat: [10, 5]",
+       "hint": "Periksa selesai sebelum konversi.",
+       "solution": "riwayat = []\ntotal = 0\nwhile True:\n    teks = input()\n    if teks == \"selesai\":\n        break\n    try:\n        angka = int(teks)\n    except ValueError:\n        print(\"Bukan angka\")\n        continue\n    riwayat.append(angka)\n    total += angka\n    print(\"Total:\", total)\nprint(\"Riwayat:\", riwayat)",
+       "explanation": "Input salah dilewati dengan continue sehingga tidak masuk riwayat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Permainan Tebak Angka",
+   "lessons": [
+    {
+     "id": "m14",
+     "title": "Aplikasi Permainan Tebak Angka",
+     "time": "04:33:18",
+     "exercises": [
+      {
+       "id": "dasar-tebak-01",
+       "title": "Tebak Angka Terbatas",
+       "difficulty": "Mini Project",
+       "description": "Angka rahasia 7 dan pemain punya 3 kesempatan. Beri tahu terlalu kecil, terlalu besar, benar, atau kesempatan habis.",
+       "goal": "Mengatur alur permainan.",
+       "concepts": [
+        "for",
+        "break",
+        "else"
+       ],
+       "file": "86_tebak_angka_terbatas.py",
+       "steps": [
+        "Batasi tiga putaran",
+        "Beri petunjuk besar atau kecil",
+        "Tandai jika menang"
+       ],
+       "input": "3\n9\n7",
+       "output": "Terlalu kecil\nTerlalu besar\nBenar",
+       "hint": "Catat apakah pemain sudah menang.",
+       "solution": "rahasia = 7\nmenang = False\nfor kesempatan in range(3):\n    tebakan = int(input())\n    if tebakan == rahasia:\n        print(\"Benar\")\n        menang = True\n        break\n    elif tebakan < rahasia:\n        print(\"Terlalu kecil\")\n    else:\n        print(\"Terlalu besar\")\nif not menang:\n    print(\"Kesempatan habis\")",
+       "explanation": "Variabel menang mencatat hasil. Jika masih False setelah loop, kesempatan sudah habis."
+      },
+      {
+       "id": "dasar-x-88",
+       "title": "Tebak Dengan Skor",
+       "difficulty": "Mini Project",
+       "description": "Angka rahasia 42. Skor awal 100, berkurang 10 tiap tebakan salah. Ulangi sampai benar atau skor 0.",
+       "goal": "Berlatih while pada kasus baru.",
+       "concepts": [
+        "while",
+        "break",
+        "if"
+       ],
+       "file": "87_tebak_dengan_skor.py",
+       "steps": [
+        "Ulangi selama skor masih ada",
+        "Kurangi skor saat salah"
+       ],
+       "input": "50\n40\n42",
+       "output": "Turunkan\nNaikkan\nSkor: 80",
+       "hint": "break saat tebakan benar.",
+       "solution": "rahasia = 42\nskor = 100\nwhile skor > 0:\n    tebakan = int(input())\n    if tebakan == rahasia:\n        break\n    skor -= 10\n    if tebakan < rahasia:\n        print(\"Naikkan\")\n    else:\n        print(\"Turunkan\")\nprint(\"Skor:\", skor)",
+       "explanation": "Skor hanya berkurang untuk tebakan salah karena break terjadi lebih dulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Ujian Sekolah",
+   "lessons": [
+    {
+     "id": "m15",
+     "title": "Aplikasi Ujian Sekolah",
+     "time": "04:41:07",
+     "exercises": [
+      {
+       "id": "dasar-ujian-01",
+       "title": "Ujian Tiga Soal",
+       "difficulty": "Mini Project",
+       "description": "Simpan tiga soal dan kunci jawaban dalam list. Hitung jawaban benar tanpa membedakan huruf besar kecil.",
+       "goal": "Menggabungkan struktur data dan loop.",
+       "concepts": [
+        "list",
+        "dict",
+        "for"
+       ],
+       "file": "88_ujian_tiga_soal.py",
+       "steps": [
+        "Susun soal dalam list",
+        "Rapikan jawaban",
+        "Hitung skor"
+       ],
+       "input": "jakarta\n5\nHIJAU",
+       "output": "Ibu kota Indonesia tahun 2020?\nJumlah sila Pancasila?\nWarna daun sehat?\nBenar: 3 dari 3",
+       "hint": "Setiap soal berupa dictionary.",
+       "solution": "daftar_soal = [\n    {\"tanya\": \"Ibu kota Indonesia tahun 2020?\", \"kunci\": \"jakarta\"},\n    {\"tanya\": \"Jumlah sila Pancasila?\", \"kunci\": \"5\"},\n    {\"tanya\": \"Warna daun sehat?\", \"kunci\": \"hijau\"},\n]\nbenar = 0\nfor soal in daftar_soal:\n    print(soal[\"tanya\"])\n    if input().strip().lower() == soal[\"kunci\"]:\n        benar += 1\nprint(f\"Benar: {benar} dari {len(daftar_soal)}\")",
+       "explanation": "Data soal terpisah dari logika, sehingga soal mudah ditambah."
+      },
+      {
+       "id": "dasar-x-89",
+       "title": "Rapor Kelas",
+       "difficulty": "Mini Project",
+       "description": "Terima jumlah siswa, lalu nama dan nilai tiap siswa. Tampilkan status tiap siswa (lulus minimal 75) dan rata-rata kelas. Jumlah siswa minimal 1.",
+       "goal": "Berlatih def pada kasus baru.",
+       "concepts": [
+        "def",
+        "dict",
+        "for"
+       ],
+       "file": "89_rapor_kelas.py",
+       "steps": [
+        "Simpan data dalam dictionary",
+        "Buat function status",
+        "Hitung rata-rata"
+       ],
+       "input": "2\nAni\n80\nBudi\n70",
+       "output": "Ani Lulus\nBudi Remedial\nRata-rata: 75.0",
+       "hint": "Pisahkan tahap input dan laporan.",
+       "solution": "def status(nilai):\n    if nilai >= 75:\n        return \"Lulus\"\n    return \"Remedial\"\n\nrapor = {}\nfor nomor in range(int(input())):\n    nama = input()\n    rapor[nama] = int(input())\n\ntotal = 0\nfor nama in rapor:\n    print(nama, status(rapor[nama]))\n    total += rapor[nama]\nprint(\"Rata-rata:\", total / len(rapor))",
+       "explanation": "Dictionary menyimpan pasangan nama dan nilai untuk diolah setelah input selesai."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Penutup",
+   "lessons": [
+    {
+     "id": "m16",
+     "title": "Penutup",
+     "time": "05:10:19",
+     "exercises": []
+    }
+   ]
+  }
+ ],
+ "description": "Sintaks inti, mulai dari variabel sampai aplikasi sederhana."
+}

@@ -1,0 +1,185 @@
+{
+ "id": "modules",
+ "title": "Python Modules",
+ "video": "https://youtu.be/dIeKPJcI2NM",
+ "groups": [
+  {
+   "title": "Pendahuluan",
+   "lessons": [
+    {
+     "id": "m1",
+     "title": "Pendahuluan",
+     "time": "00:00:00",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Pengenalan Modules",
+   "lessons": [
+    {
+     "id": "m2",
+     "title": "Pengenalan Modules",
+     "time": "00:01:30",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Membuat Modules Sendiri",
+   "lessons": [
+    {
+     "id": "m3",
+     "title": "Membuat Modules Sendiri",
+     "time": "00:05:57",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Cara Import Modules",
+   "lessons": [
+    {
+     "id": "m4",
+     "title": "Cara Import Modules",
+     "time": "00:22:13",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Modules Standard Library",
+   "lessons": [
+    {
+     "id": "m5",
+     "title": "Modules Standard Library",
+     "time": "00:31:20",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Package",
+   "lessons": [
+    {
+     "id": "m6",
+     "title": "Package",
+     "time": "00:57:16",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Project Terstruktur",
+   "lessons": [
+    {
+     "id": "m7",
+     "title": "Project Terstruktur",
+     "time": "01:07:31",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Package Manager",
+   "lessons": [
+    {
+     "id": "m8",
+     "title": "Package Manager",
+     "time": "01:14:28",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Environment",
+   "lessons": [
+    {
+     "id": "m9",
+     "title": "Virtual Environment",
+     "time": "01:21:03",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Library Populer",
+   "lessons": [
+    {
+     "id": "m10",
+     "title": "Library Populer",
+     "time": "01:34:07",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Proyek Nyata",
+   "lessons": [
+    {
+     "id": "m11",
+     "title": "Proyek Nyata",
+     "time": "01:50:51",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Kalkulator Sederhana",
+   "lessons": [
+    {
+     "id": "m12",
+     "title": "Aplikasi Kalkulator Sederhana",
+     "time": "01:52:09",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Permainan Tebak Angka",
+   "lessons": [
+    {
+     "id": "m13",
+     "title": "Aplikasi Permainan Tebak Angka",
+     "time": "01:56:15",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Ujian Sekolah",
+   "lessons": [
+    {
+     "id": "m14",
+     "title": "Aplikasi Ujian Sekolah",
+     "time": "01:59:04",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Post dan Comment",
+   "lessons": [
+    {
+     "id": "m15",
+     "title": "Aplikasi Post dan Comment",
+     "time": "02:03:10",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Penutup",
+   "lessons": [
+    {
+     "id": "m16",
+     "title": "Penutup",
+     "time": "02:23:38",
+     "exercises": []
+    }
+   ]
+  }
+ ],
+ "description": "Memecah kode menjadi module dan package serta memakai library.",
+ "locked": true
+}

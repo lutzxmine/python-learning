@@ -1,0 +1,163 @@
+{
+ "id": "oop",
+ "title": "Python OOP",
+ "video": "https://youtu.be/OZei4JKgfFw",
+ "groups": [
+  {
+   "title": "Pendahuluan",
+   "lessons": [
+    {
+     "id": "m1",
+     "title": "Pendahuluan",
+     "time": "00:00:00",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Pengenalan OOP",
+   "lessons": [
+    {
+     "id": "m2",
+     "title": "Pengenalan OOP",
+     "time": "00:01:29",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Membuat Project",
+   "lessons": [
+    {
+     "id": "m3",
+     "title": "Membuat Project",
+     "time": "00:10:38",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Class dan Object",
+   "lessons": [
+    {
+     "id": "m4",
+     "title": "Class dan Object",
+     "time": "00:13:38",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Constructor dan Special Methods",
+   "lessons": [
+    {
+     "id": "m5",
+     "title": "Constructor dan Special Methods",
+     "time": "00:33:38",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Decorator",
+   "lessons": [
+    {
+     "id": "m6",
+     "title": "Decorator",
+     "time": "00:44:52",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Encapsulation",
+   "lessons": [
+    {
+     "id": "m7",
+     "title": "Encapsulation",
+     "time": "01:00:18",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Inheritance",
+   "lessons": [
+    {
+     "id": "m8",
+     "title": "Inheritance",
+     "time": "01:11:58",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Polymorphism",
+   "lessons": [
+    {
+     "id": "m9",
+     "title": "Polymorphism",
+     "time": "01:38:42",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Exception Handling",
+   "lessons": [
+    {
+     "id": "m10",
+     "title": "Exception Handling",
+     "time": "02:00:22",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Proyek Nyata",
+   "lessons": [
+    {
+     "id": "m11",
+     "title": "Proyek Nyata",
+     "time": "02:13:52",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Ujian Sekolah",
+   "lessons": [
+    {
+     "id": "m12",
+     "title": "Aplikasi Ujian Sekolah",
+     "time": "02:14:58",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Aplikasi Manajemen Aset",
+   "lessons": [
+    {
+     "id": "m13",
+     "title": "Aplikasi Manajemen Aset",
+     "time": "02:27:30",
+     "exercises": []
+    }
+   ]
+  },
+  {
+   "title": "Penutup",
+   "lessons": [
+    {
+     "id": "m14",
+     "title": "Penutup",
+     "time": "02:55:16",
+     "exercises": []
+    }
+   ]
+  }
+ ],
+ "description": "Menyusun program dengan class, object, dan pewarisan.",
+ "locked": true
+}
